@@ -55,7 +55,7 @@
     "@babel/core": "^8.1.0",
     "@bring-it/npm": "^0.9.6",
     "@nice-move/all-in-base": "^0.9.6",
-    "ava": "^8.4.0",
+    "ava": "^8.5.0",
     "eslint": "^10.14.0",
     "garou": "^0.9.22",
     "prettier": "~3.9.10",
