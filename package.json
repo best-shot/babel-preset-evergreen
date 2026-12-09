@@ -44,15 +44,15 @@
     "version:pin": "syncpack fix-mismatches"
   },
   "dependencies": {
-    "@babel/helper-plugin-utils": "^8.0.1",
-    "@babel/preset-env": "^8.0.7",
+    "@babel/helper-plugin-utils": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
     "babel-plugin-polyfill-corejs3": "^1.0.0",
     "core-js": "^3.51.0",
     "core-js-compat": "^3.51.0",
     "miniprogram-compat": "^1.0.5"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.0",
+    "@babel/core": "^8.1.5",
     "@bring-it/npm": "^0.9.6",
     "@nice-move/all-in-base": "^0.9.6",
     "ava": "^8.4.0",
@@ -62,7 +62,7 @@
     "typescript": "~6.0.3"
   },
   "peerDependencies": {
-    "@babel/core": "^8.1.0"
+    "@babel/core": "^8.1.5"
   },
   "packageManager": "pnpm@12.16.0",
   "engines": {
